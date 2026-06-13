@@ -1,0 +1,6 @@
+{
+  "name": "Tử Vi Đại Việt",
+  "description": "Nền tảng xem lá số Tử Vi Nam Phái cổ truyền, Lịch Âm Dương, Xem Ngày Tốt, Phong Thủy phong phú và Trợ lý Luận giải Thông minh bằng công nghệ AI sinh thành.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
